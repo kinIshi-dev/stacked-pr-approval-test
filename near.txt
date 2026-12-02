@@ -18,7 +18,7 @@ near line 17
 near line 18
 near line 19
 s6-btn-fixlower-bottom changed
-near line 21
+s6 bottom fix
 near line 22
 near line 23
 near line 24
