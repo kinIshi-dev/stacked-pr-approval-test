@@ -7,7 +7,7 @@ other line 6
 other line 7
 other line 8
 other line 9
-other line 10
+s5-rebasemerge-top changed
 other line 11
 other line 12
 other line 13
