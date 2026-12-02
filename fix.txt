@@ -3,7 +3,7 @@ fix line 2
 fix line 3
 fix line 4
 s4-fixlower-bottom changed
-fix line 6
+s4 bottom fix
 fix line 7
 fix line 8
 fix line 9
